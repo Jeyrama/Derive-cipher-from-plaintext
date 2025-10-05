@@ -25,3 +25,5 @@ function cipherFromPlaintext(key,text) {
   key = [...new Set(key.toLowerCase().replace(/[^a-z]/g,''))];
   return text.replace(/[a-z]/g,c => String.fromCharCode(97+key.indexOf(c)));
 }
+
+// or
