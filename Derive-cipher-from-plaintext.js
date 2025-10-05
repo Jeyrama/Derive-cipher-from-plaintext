@@ -27,3 +27,10 @@ function cipherFromPlaintext(key,text) {
 }
 
 // or
+
+const cipherFromPlaintext = (plainText, encodedText) => {
+  const decipher = [...new Set(plainText.toLowerCase().replace(/[^a-z]/g, ''))]
+                    .reduce((acc, ch, idx) => ({...acc, [ch]: String.fromCharCode(idx + 97)}), {});
+  
+  return encodedText.replace(/[a-z]/g, ch => decipher[ch]);
+}
