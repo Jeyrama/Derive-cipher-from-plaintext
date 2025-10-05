@@ -17,3 +17,6 @@ To decipher it, you would apply the cipher in reverse (i.e., turn "d" back into 
 You can assume that all letters of the alphabet will be included in the plaintext. 
 Non-letters should be left in place, unchanged. Please note that any upper-case letters in the encoded string would remain unchanged.
 */
+
+
+// Solution
