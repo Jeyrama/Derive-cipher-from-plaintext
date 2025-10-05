@@ -20,3 +20,8 @@ Non-letters should be left in place, unchanged. Please note that any upper-case 
 
 
 // Solution
+
+function cipherFromPlaintext(key,text) {
+  key = [...new Set(key.toLowerCase().replace(/[^a-z]/g,''))];
+  return text.replace(/[a-z]/g,c => String.fromCharCode(97+key.indexOf(c)));
+}
